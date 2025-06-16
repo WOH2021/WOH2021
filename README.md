@@ -16,13 +16,22 @@ Here are some ideas to get you started:
 
 :raising_hand: I am a Tech Enthusiast with Full Stack capabilities. Helping Multinationals and Startups to grow their business.
 
-:round_pushpin: Currently based in Rotterdam and working graduating from my second immersive training in Software Archteture. 
+:round_pushpin: Currently based in Oporto and working at Critical Techworks, helping shape the future of cars. 
 
 :computer: I enjoy spending my time on personal projects and learning more about Technology.
 
 # 🔧 Technologies & Tools
 <table>
   <tr>
+    <td align="center" height="108" width="108">
+      <img
+        src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"
+        width="48"
+        height="48"
+        alt="Python"
+      />
+      <br /><strong>Python</strong>
+    </td>
     <td align="center" height="108" width="108">
       <img
         src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ruby/ruby-original.svg"

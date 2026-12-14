@@ -14,7 +14,11 @@ Here are some ideas to get you started:
 -->
 # 👋 Hey there! I'm Whalton,
 
-:raising_hand: I am a Tech Enthusiast with Full Stack capabilities. Helping Multinationals and Startups to grow their business.
+:raising_hand: I am a Senior Product Owner with 14+ years leading cross-functional teams and driving organizational excellence, with a growing specialization in AI-powered products and platforms. Proven track record defining and scaling connected AI platforms, conversational AI systems trained on proprietary data, and agentic AI workflows that accelerate delivery. Combines deep product management expertise with a strong user-experience orientation, translating complex technical capability into measurable business and customer value for Fortune Global 500 companies.
+
+Skills:
+
+AI literacy, AI, automation and data application, and human-centric skills such as resilience, creativity, analytical thinking, curiosity and leadership.
 
 :round_pushpin: Currently based in Oporto and working at Critical Techworks, helping shape the future of cars. 
 
